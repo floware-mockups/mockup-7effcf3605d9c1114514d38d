@@ -1,0 +1,245 @@
+{
+  "title": "Gestione delle pratiche dello sportello",
+  "description": "Consultazione delle richieste dei cittadini con stato di avanzamento e scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche dello sportello",
+      "description": "Elenco delle richieste con stato e scadenza prevista.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In istruttoria",
+          "value": "7"
+        },
+        {
+          "label": "In scadenza entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data presentazione",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Accesso agli atti",
+          "12/05/2026",
+          "26/05/2026",
+          "Ricevuta"
+        ],
+        [
+          "SP-26042",
+          "Occupazione suolo",
+          "13/05/2026",
+          "27/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26043",
+          "Iscrizione al servizio",
+          "14/05/2026",
+          "28/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26044",
+          "Certificazione anagrafica",
+          "15/05/2026",
+          "29/05/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26045",
+          "Concessione sala",
+          "16/05/2026",
+          "30/05/2026",
+          "Ricevuta"
+        ],
+        [
+          "SP-26046",
+          "Rimborso tariffa",
+          "17/05/2026",
+          "31/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26047",
+          "Permesso temporaneo",
+          "18/05/2026",
+          "01/06/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26048",
+          "Accesso agli atti",
+          "19/05/2026",
+          "02/06/2026",
+          "Conclusa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data presentazione",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "in-istruttoria",
+      "title": "In istruttoria",
+      "description": "Richieste attualmente in lavorazione e relative scadenze.",
+      "metrics": [
+        {
+          "label": "Pratiche",
+          "value": "7"
+        },
+        {
+          "label": "Scadenze entro 3 giorni",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-26042",
+          "Occupazione suolo",
+          "Nubi Permessi",
+          "27/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26043",
+          "Iscrizione al servizio",
+          "Vela Servizi",
+          "28/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26046",
+          "Rimborso tariffa",
+          "Lumo Rimborsi",
+          "31/05/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26049",
+          "Concessione sala",
+          "Nubi Spazi",
+          "03/06/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26050",
+          "Permesso temporaneo",
+          "Vela Permessi",
+          "04/06/2026",
+          "In istruttoria"
+        ],
+        [
+          "SP-26051",
+          "Accesso agli atti",
+          "Lumo Archivi",
+          "05/06/2026",
+          "In istruttoria"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "da-integrare",
+      "title": "Richieste da integrare",
+      "description": "Pratiche per cui è necessario completare le informazioni prima della valutazione.",
+      "metrics": [
+        {
+          "label": "In attesa di integrazione",
+          "value": "3"
+        },
+        {
+          "label": "Scadenza più vicina",
+          "value": "29/05/2026"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Integrazione richiesta",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-26044",
+          "Certificazione anagrafica",
+          "Dichiarazione sostitutiva",
+          "29/05/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26047",
+          "Permesso temporaneo",
+          "Planimetria dello spazio",
+          "01/06/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26052",
+          "Concessione sala",
+          "Indicazione della capienza",
+          "06/06/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26053",
+          "Rimborso tariffa",
+          "Estremi della richiesta",
+          "07/06/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26054",
+          "Accesso agli atti",
+          "Precisazione dell'intervallo",
+          "08/06/2026",
+          "Da integrare"
+        ],
+        [
+          "SP-26055",
+          "Iscrizione al servizio",
+          "Scelta della fascia oraria",
+          "09/06/2026",
+          "Da integrare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Integrazione richiesta",
+        "Scadenza",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
